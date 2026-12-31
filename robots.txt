@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mogahedosman933-droid.github.io/moas-exam/sitemap.xml
+Sitemap: https://moasiepa.github.io/moas-exam-/sitemap.xml
